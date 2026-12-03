@@ -1,0 +1,4 @@
+*.kra
+*.kra~
+.DS_Store
+Thumbs.db
