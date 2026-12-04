@@ -1,0 +1,23 @@
+{
+  "name": "pagina-coms",
+  "version": "1.0.0",
+  "main": "export-sheets.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/8BitSnout/PriceSheet.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/8BitSnout/PriceSheet/issues"
+  },
+  "homepage": "https://github.com/8BitSnout/PriceSheet#readme",
+  "description": "",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=2000, initial-scale=1.0" />
+  <title>Snout In 8 bits (18+ NSFW) — Commission Sheet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    @page {
+      size: 2000px 2500px;
+      margin: 0;
+    }
+
+    :root {
+      --bg: #0d0c12;
+      --surface: #171520;
+      --surface-2: #201d2c;
+      --text: #f3f0e8;
+      --muted: #b8b0cc;
+      --accent: #ff2a6d;
+      --accent-2: #c8ff00;
+      --accent-3: #38e8ff;
+      --danger: #ff4757;
+      --will: #4cd137;
+      --border: #2e2940;
+      --sheet-shadow: 8px 8px 0px #000000;
+    }
+
+    body.theme-nsfw {
+      --accent: #ff2a6d;
+      --accent-2: #c8ff00;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 2000px;
+      height: 2500px;
+      overflow: hidden;
+      padding: 0;
+      margin: 0;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(rgba(255, 42, 109, 0.1) 2px, transparent 2px),
+        radial-gradient(rgba(200, 255, 0, 0.06) 2px, transparent 2px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+      color: var(--text);
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .sheet {
+      width: 2000px;
+      height: 2500px;
+      padding: 42px 52px 38px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      overflow: hidden;
+    }
+
+    /* --- HEADER --- */
+    .sheet-header {
+      background:
+        linear-gradient(135deg, rgba(255, 42, 109, 0.16) 0%, rgba(23, 21, 32, 0.96) 50%, rgba(200, 255, 0, 0.09) 100%),
+        var(--surface);
+      border: 4px solid var(--accent);
+      border-radius: 16px;
+      box-shadow: var(--sheet-shadow);
+      padding: 24px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-shrink: 0;
+    }
+
+    .header-left {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .header-title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .sheet-header h1 {
+      font-family: 'Silkscreen', monospace;
+      font-size: 56px;
+      line-height: 1.05;
+      letter-spacing: 0.5px;
+      color: var(--text);
+      text-shadow: 5px 5px 0 #000;
+      margin: 0;
+    }
+
+    .sheet-handle {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 34px;
+      font-weight: 700;
+      color: var(--accent-2);
+      text-shadow: 3px 3px 0 #000;
+    }
+
+    .sheet-subtitle {
+      font-size: 25px;
+      font-weight: 500;
+      color: var(--muted);
+      line-height: 1.25;
+    }
+
+    .header-badges {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+    }
+
+    .sheet-badge {
+      font-family: 'Silkscreen', monospace;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.2;
+      padding: 15px 22px;
+      border-radius: 999px;
+      border: 4px solid #000;
+      box-shadow: 6px 6px 0 #000;
+      white-space: nowrap;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .sheet-badge-open {
+      background: var(--accent-2);
+      color: #0d0c12;
+    }
+
+    .sheet-badge-nsfw {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    /* --- SHOWCASE / PRICES (~60% visual area) --- */
+    .showcase-card {
+      background: var(--surface);
+      border: 4px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--sheet-shadow);
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+
+    .art-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 22px;
+      height: 1170px;
+      flex-shrink: 0;
+    }
+
+    .right-col {
+      display: grid;
+      grid-template-rows: 1.15fr 0.85fr;
+      gap: 22px;
+      height: 100%;
+      min-height: 0;
+    }
+
+    .art-card {
+      background: var(--surface-2);
+      border: 4px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 7px 7px 0 #000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 0;
+    }
+
+    .art-card.featured {
+      border-color: var(--accent);
+    }
+
+    .art-card.card-lime {
+      border-color: var(--accent-2);
+    }
+
+    .art-card.card-cyan {
+      border-color: var(--accent-3);
+    }
+
+    .art-stage {
+      flex: 1 1 auto;
+      min-height: 0;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px 20px;
+      background-color: #12101a;
+      background-image:
+        radial-gradient(rgba(255, 42, 109, 0.16) 2px, transparent 2px),
+        linear-gradient(180deg, rgba(255, 42, 109, 0.04), rgba(0, 0, 0, 0.28));
+      background-size: 20px 20px, 100% 100%;
+      overflow: hidden;
+    }
+
+    .art-card.card-lime .art-stage {
+      background-image:
+        radial-gradient(rgba(200, 255, 0, 0.14) 2px, transparent 2px),
+        linear-gradient(180deg, rgba(200, 255, 0, 0.03), rgba(0, 0, 0, 0.28));
+    }
+
+    .art-card.card-cyan .art-stage {
+      background-image:
+        radial-gradient(rgba(56, 232, 255, 0.15) 2px, transparent 2px),
+        linear-gradient(180deg, rgba(56, 232, 255, 0.04), rgba(0, 0, 0, 0.28));
+    }
+
+    .art-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      filter: drop-shadow(0 16px 26px rgba(0, 0, 0, 0.85));
+    }
+
+    .art-stage.flush-bottom {
+      padding-bottom: 0;
+      align-items: flex-end;
+    }
+
+    .art-stage.flush-bottom img {
+      object-position: center bottom;
+    }
+
+    .art-meta {
+      background: #191624;
+      border-top: 4px solid var(--border);
+      padding: 18px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .art-card.featured .art-meta {
+      border-top-color: var(--accent);
+    }
+
+    .art-card.card-lime .art-meta {
+      border-top-color: var(--accent-2);
+    }
+
+    .art-card.card-cyan .art-meta {
+      border-top-color: var(--accent-3);
+    }
+
+    .art-meta h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.1;
+    }
+
+    .art-price {
+      font-family: 'Silkscreen', monospace;
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1;
+      text-shadow: 3px 3px 0 #000;
+      white-space: nowrap;
+    }
+
+    .art-card.card-lime .art-price {
+      color: var(--accent-2);
+    }
+
+    .art-card.card-cyan .art-price {
+      color: var(--accent-3);
+    }
+
+    /* Reference Sheet + Add-ons */
+    .ref-row {
+      background:
+        linear-gradient(90deg, rgba(255, 42, 109, 0.16), rgba(200, 255, 0, 0.08)),
+        var(--surface-2);
+      border: 4px dashed var(--accent-2);
+      border-radius: 12px;
+      padding: 18px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-shrink: 0;
+    }
+
+    .ref-info {
+      display: flex;
+      align-items: baseline;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .ref-info strong {
+      font-family: 'Silkscreen', monospace;
+      font-size: 34px;
+      color: var(--text);
+      letter-spacing: 0.4px;
+    }
+
+    .ref-info span {
+      font-size: 25px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .ref-price {
+      font-family: 'Silkscreen', monospace;
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--accent-2);
+      text-shadow: 3px 3px 0 #000;
+      white-space: nowrap;
+    }
+
+    .addons-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      flex-shrink: 0;
+    }
+
+    .addon-box {
+      background: #13111c;
+      border: 3px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .addon-label {
+      font-size: 25px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .addon-val {
+      font-family: 'Silkscreen', monospace;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    /* --- BOTTOM INFO GRID --- */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.04fr;
+      gap: 22px;
+      flex-shrink: 0;
+      height: 608px;
+    }
+
+    .info-left {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      height: 100%;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 4px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--sheet-shadow);
+      padding: 20px 24px;
+    }
+
+    .panel-title {
+      font-family: 'Silkscreen', monospace;
+      font-size: 32px;
+      color: var(--accent);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      line-height: 1.1;
+    }
+
+    .panel-title::before {
+      content: ">";
+      color: var(--accent-2);
+    }
+
+    /* Will / Won't */
+    .will-wont-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .ww-card {
+      background: var(--surface);
+      border: 4px solid var(--border);
+      border-radius: 14px;
+      box-shadow: var(--sheet-shadow);
+      padding: 18px 22px;
+    }
+
+    .ww-will {
+      border-top: 8px solid var(--will);
+    }
+
+    .ww-wont {
+      border-top: 8px solid var(--danger);
+    }
+
+    .ww-card h3 {
+      font-family: 'Silkscreen', monospace;
+      font-size: 28px;
+      margin-bottom: 10px;
+      line-height: 1.1;
+    }
+
+    .ww-will h3 {
+      color: var(--will);
+    }
+
+    .ww-wont h3 {
+      color: var(--danger);
+    }
+
+    .ww-card p {
+      font-size: 24px;
+      line-height: 1.34;
+      color: var(--text);
+    }
+
+    /* Payment Methods */
+    .pay-panel {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .pay-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .pay-card {
+      background: var(--surface-2);
+      border: 3px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .pay-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .pay-top strong {
+      font-size: 24px;
+      color: var(--text);
+      line-height: 1.15;
+    }
+
+    .pay-card .pay-pill {
+      font-family: 'Silkscreen', monospace;
+      font-size: 18px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .pay-card .pay-pill.lime {
+      background: var(--accent-2);
+      color: #0d0c12;
+    }
+
+    .pay-card .pay-desc {
+      font-size: 24px;
+      line-height: 1.28;
+      color: var(--muted);
+    }
+
+    /* Quick T.O.S. */
+    .tos-panel {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .tos-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1 1 auto;
+      gap: 12px;
+    }
+
+    .tos-list li {
+      background: var(--surface-2);
+      border: 3px solid var(--border);
+      border-left: 7px solid var(--accent-2);
+      border-radius: 10px;
+      padding: 14px 18px;
+      font-size: 24px;
+      line-height: 1.32;
+      color: var(--text);
+    }
+
+    .tos-list li.tos-warn {
+      border-left-color: var(--accent);
+      background: rgba(255, 42, 109, 0.12);
+      border-color: rgba(255, 42, 109, 0.45);
+    }
+
+    .tos-list li strong {
+      color: var(--accent-2);
+    }
+
+    .tos-list li.tos-warn strong {
+      color: var(--accent);
+    }
+
+    /* --- FOOTER CTA --- */
+    .sheet-footer {
+      background:
+        linear-gradient(90deg, rgba(255, 42, 109, 0.16), rgba(200, 255, 0, 0.12)),
+        var(--surface);
+      border: 4px solid var(--accent-2);
+      border-radius: 14px;
+      box-shadow: var(--sheet-shadow);
+      padding: 18px 32px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .sheet-footer p {
+      font-family: 'Silkscreen', monospace;
+      font-size: 24px;
+      color: var(--text);
+      letter-spacing: 0.3px;
+      line-height: 1.25;
+    }
+
+    .sheet-footer span {
+      color: var(--accent-2);
+    }
+  </style>
+</head>
+<body class="theme-nsfw">
+  <main class="sheet">
+
+    <!-- HEADER -->
+    <header class="sheet-header">
+      <div class="header-left">
+        <div class="header-title-row">
+          <h1>SNOUT IN 8 BITS</h1>
+          <span class="sheet-handle">@SnoutIn8bits</span>
+        </div>
+        <p class="sheet-subtitle">8-bit degenerate drawing 32+ bit spicy furry art • 100% Hand-Drawn • No AI</p>
+      </div>
+      <div class="header-badges">
+        <span class="sheet-badge sheet-badge-open">COMMISSIONS OPEN</span>
+        <span class="sheet-badge sheet-badge-nsfw">18+ NSFW OK</span>
+      </div>
+    </header>
+
+    <!-- PRICES & ARTWORK SHOWCASE -->
+    <section class="showcase-card">
+      <div class="art-grid">
+        <!-- Left Tall Column: Fullbody -->
+        <article class="art-card featured">
+          <div class="art-stage">
+            <img src="entero.png" alt="Fullbody commission example" />
+          </div>
+          <div class="art-meta">
+            <h2>Fullbody</h2>
+            <span class="art-price">$45 USD</span>
+          </div>
+        </article>
+
+        <!-- Right Column: Halfbody + Headshot -->
+        <div class="right-col">
+          <article class="art-card card-lime">
+            <div class="art-stage flush-bottom">
+              <img src="half.png" alt="Halfbody commission example" />
+            </div>
+            <div class="art-meta">
+              <h2>Halfbody</h2>
+              <span class="art-price">$35 USD</span>
+            </div>
+          </article>
+
+          <article class="art-card card-cyan">
+            <div class="art-stage flush-bottom">
+              <img src="headshot.png" alt="Icon / Headshot commission example" />
+            </div>
+            <div class="art-meta">
+              <h2>Icon / Headshot</h2>
+              <span class="art-price">$25 USD</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Reference Sheet Banner -->
+      <div class="ref-row">
+        <div class="ref-info">
+          <strong>Reference Sheet (SFW / NSFW)</strong>
+          <span>Custom layouts, color palette &amp; key details</span>
+        </div>
+        <span class="ref-price">$60 USD</span>
+      </div>
+
+      <!-- Add-ons -->
+      <div class="addons-row">
+        <div class="addon-box">
+          <span class="addon-label">Extra character</span>
+          <span class="addon-val">+80%</span>
+        </div>
+        <div class="addon-box">
+          <span class="addon-label">Complex BG</span>
+          <span class="addon-val">+$15–$30</span>
+        </div>
+        <div class="addon-box">
+          <span class="addon-label">Complex design</span>
+          <span class="addon-val">+$10</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WILL / WON'T + PAYMENT + QUICK TOS -->
+    <section class="info-grid">
+      <div class="info-left">
+        <!-- Will / Won't Draw -->
+        <div class="will-wont-grid">
+          <div class="ww-card ww-will">
+            <h3>✓ Will Draw</h3>
+            <p>All furry species (canines, felines, dragons, scalies, protogens, etc.), OCs, fanart, couples, mild gore/horror, NSFW (18+ only).</p>
+          </div>
+          <div class="ww-card ww-wont">
+            <h3>✗ Won't Draw</h3>
+            <p>Mecha, realism, hate speech, underage/cub, feral, or any illegal/extreme content.</p>
+          </div>
+        </div>
+
+        <!-- Payment Methods -->
+        <div class="panel pay-panel">
+          <h2 class="panel-title">Payment Methods (USD)</h2>
+          <div class="pay-grid">
+            <div class="pay-card">
+              <div class="pay-top">
+                <strong>PayPal</strong>
+                <span class="pay-pill">Preferred</span>
+              </div>
+              <span class="pay-desc">Fast USD checkout</span>
+            </div>
+            <div class="pay-card">
+              <div class="pay-top">
+                <strong>Bank Transfer USD</strong>
+                <span class="pay-pill lime">Recommended</span>
+              </div>
+              <span class="pay-desc">Wise, Remitly, US ACH (card / local bank)</span>
+            </div>
+            <div class="pay-card">
+              <div class="pay-top">
+                <strong>Crypto</strong>
+              </div>
+              <span class="pay-desc">SOL, LTC, USDT/USDC</span>
+            </div>
+            <div class="pay-card">
+              <div class="pay-top">
+                <strong>Airtm</strong>
+              </div>
+              <span class="pay-desc">Direct transfer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick T.O.S. -->
+      <div class="panel tos-panel">
+        <h2 class="panel-title">Quick T.O.S.</h2>
+        <ul class="tos-list">
+          <li><strong>100% hand-drawn (No AI)</strong> • <strong>18+ clients &amp; characters only</strong> for NSFW • Turnaround: <strong>1–3 weeks</strong></li>
+          <li><strong>WIPs on request</strong> (up to 3 minor sketch revisions)</li>
+          <li><strong>Payment upon sketch approval</strong> / before final HD file (no refunds once completed)</li>
+          <li><strong>Personal &amp; commercial use</strong> included with credit (<strong>@SnoutIn8bits</strong>) • <strong>NO</strong> reselling, AI training, or NFTs</li>
+          <li class="tos-warn"><strong>IMPORTANT:</strong> Leave bank transfer memo blank or write <strong>"Digital art"</strong> only (<strong>NEVER include NSFW terms</strong>)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FOOTER / CTA -->
+    <footer class="sheet-footer">
+      <p><span>DM to order</span> on X, Bluesky, Telegram or Reddit • Full T.O.S. in bio</p>
+    </footer>
+
+  </main>
+</body>
+</html>
